@@ -1,6 +1,6 @@
 return {
     "andweeb/presence.nvim",
-    config = function() 
+    config = function()
         require("presence").setup({
             auto_update         = true,                       -- Update activity based on autocmd events (if `false`, map or manually execute `:lua package.loaded.presence:update()`)
             neovim_image_text   = "Bare witness!", -- Text displayed when hovered over the Neovim image

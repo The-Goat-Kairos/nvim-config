@@ -5,20 +5,30 @@ return {
         require("conform").setup({
             formatters_by_ft = {
                 c = { "clang-format" },
-                haskell = { "my_fourmolu" },
+                haskell = { "stylish_hask" },
+                -- haskell = { "my_fourmolu" },
                 html = { "html_beautify" },
                 lua = { "my_stylua", stop_after_first = true },
                 javascript = { "my_prettierd", stop_after_first = true },
             },
             formatters = {
-                my_fourmolu = {
-                    command = "fourmolu",
-                    stdin = true,
+                stylish_hask = {
+                    command = "stylish-haskell",
+                    stin = true,
                     args = {
-                        "--stdin-input-file",
-                        "$FILENAME"
-                    },
+                        "$FILENAME",
+                        "--config",
+                        "/home/kairos/dev/env/.config/nvim/lua/resources/.stylish-haskell.yaml"
+                    }
                 },
+                -- my_fourmolu = {
+                --     command = "fourmolu",
+                --     stdin = true,
+                --     args = {
+                --         "--stdin-input-file",
+                --         "$FILENAME"
+                --     },
+                -- },
                 my_stylua = {
                     command = "stylua",
                     args = {
