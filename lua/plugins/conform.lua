@@ -6,6 +6,7 @@ return {
             formatters_by_ft = {
                 c = { "clang-format" },
                 haskell = { "stylish_hask" },
+                rust = { "rustfmt", lsp_format = "fallback" },
                 -- haskell = { "my_fourmolu" },
                 html = { "html_beautify" },
                 lua = { "my_stylua", stop_after_first = true },

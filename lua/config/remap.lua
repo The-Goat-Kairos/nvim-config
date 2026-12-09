@@ -5,6 +5,9 @@ vim.keymap.set("n", "<BS><BS>", vim.cmd.Ex)
 vim.keymap.set("v", "K", ":m '>-2<CR>gv=gv")
 vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
 
+vim.keymap.set("x", "K", ":<C-u>'<,'>move '<-2<CR>gv=gv", { silent = true })
+vim.keymap.set("x", "J", ":<C-u>'<,'>move '>+1<CR>gv=gv", { silent = true })
+
 --vim.keymap.set("n", "~", "~h")
 
 vim.keymap.set("v", ">>", ">egv")

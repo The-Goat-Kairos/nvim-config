@@ -18,4 +18,9 @@ vim.cmd("let g:haskell_enable_static_pointers = 1")
 vim.cmd("let g:haskell_backpack = 1")
 vim.cmd("let g:haskell_classic_highlighting = 1")
 
+-- VimTex
+vim.cmd("let g:vimtex_view_method = 'zathura'")
+vim.cmd("let g:vimtex_view_general_viewer = 'okular'")
+vim.cmd("let g:vimtex_view_general_options = '--unique file:@pdf\\#src:@line@tex'")
+
 vim.deprecate = function() end
