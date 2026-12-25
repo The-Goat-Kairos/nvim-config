@@ -23,11 +23,34 @@ return {
         require("mason-lspconfig").setup({
             ensure_installed = {
                 "lua_ls",
+                "pylsp"
             },
             handlers = {
                 function(server_name)
                     require("lspconfig")[server_name].setup {
                         capabilities = capabilities
+                    }
+                end,
+
+                ["pylsp"] = function()
+                    print("Hi")
+                    require("lspconfig").pylsp.setup {
+                        capabilities = capabilities,
+                        settings = {
+                            pylsp = {
+                                plugins = {
+                                    pycodestyle = { enabled = false },
+                                    pydocstyle  = { enabled = false },
+                                    flake8      = { enabled = false },
+                                    pylint      = { enabled = false },
+                                    mccabe      = { enabled = false },
+
+                                    pyflakes    = { enabled = false },
+                                    autopep8    = { enabled = false },
+                                    yapf        = { enabled = false },
+                                },
+                            },
+                        },
                     }
                 end,
 
