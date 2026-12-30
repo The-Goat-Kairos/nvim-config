@@ -1,3 +1,4 @@
+local vim = vim
 vim.opt.nu = true
 vim.opt.relativenumber = true
 
@@ -5,6 +6,8 @@ vim.opt.tabstop = 4
 vim.opt.softtabstop = 4
 vim.opt.shiftwidth = 4
 vim.opt.expandtab = true
+vim.opt.textwidth = 120
+vim.opt.formatoptions:append("t")
 
 vim.opt.smartindent = true
 
